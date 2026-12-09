@@ -153,7 +153,7 @@ details p{padding:0 26px 22px;color:var(--muted);font-size:17px;animation:fade .
 @keyframes spin{to{transform:rotate(360deg)}}
 .cta>*{position:relative}
 .cta .sub{color:rgba(255,255,255,.65)}
-.cta .btn{margin-top:34px}
+.cta .btns{margin-top:30px}
 
 footer{padding:40px 0 50px;text-align:center;color:#7A857F;font-size:15px}
 footer .links{display:flex;gap:24px;justify-content:center;flex-wrap:wrap;margin-bottom:14px;font-weight:700;color:var(--green)}
@@ -180,14 +180,14 @@ footer .links a:hover{color:var(--gold)}
 <nav id="nav">
   <a class="brand" href="./"><img src="assets/icon.png" alt="">منصة أبنائي</a>
   <div class="navlinks"><a href="#features">المزايا</a><a href="#how">كيف يشتغل</a><a href="#faq">أسئلة</a><a href="support.html">الدعم</a></div>
-  <a class="navcta" href="https://apps.apple.com/sa/app/id6844526636">حمّل التطبيق</a>
+  <a class="navcta" href="#download">حمّل التطبيق</a>
 </nav>
 
 <header class="hero">
   <div class="orb a"></div><div class="orb b"></div><div class="orb c"></div>
   <div class="wrap">
     <div>
-      <span class="badge"><i></i>متوفر الحين على App Store</span>
+      <span class="badge"><i></i>متوفر الحين للآيفون والأندرويد</span>
       <h1><span class="line"><span>يا أولياء الأمور…</span></span><span class="line"><span class="gold-text">خلاص ارتاحوا</span></span></h1>
       <p class="lead">كل عيالك في شاشة وحدة. الواجبات والاختبارات ورسائل المعلمين من منصة مدرستي، مرتبة بالأقرب ومع تذكير قبل الموعد.</p>
       <div class="btns">
@@ -195,9 +195,9 @@ footer .links a:hover{color:var(--gold)}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>
           حمّله من App Store
         </a>
-        <a class="btn glass" href="#features">وش يسوي؟</a>
+        <a class="btn glass" href="https://github.com/hmsmm2030/abnaei-site/releases/latest/download/abnaei.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16V11a7 7 0 0 1 14 0v5"/><path d="M5 16h14v2a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z"/><path d="M8 5 6.5 2.5M16 5l1.5-2.5"/><path d="M9.5 9.5h.01M14.5 9.5h.01"/></svg>حمّل للأندرويد</a>
       </div>
-      <p class="note">للآيفون في السعودية · تطبيق مستقل وغير تابع لوزارة التعليم</p>
+      <p class="note">الأندرويد: ملف APK مباشر · <a href="#android" style="text-decoration:underline">طريقة التثبيت</a> · تطبيق مستقل وغير تابع لوزارة التعليم</p>
     </div>
 
     <div class="stage">
@@ -268,19 +268,19 @@ footer .links a:hover{color:var(--gold)}
       <details class="reveal"><summary>هل التطبيق تابع لوزارة التعليم؟</summary><p>لا. منصة أبنائي تطبيق مستقل، يعرض لك صفحة منصة مدرستي الخاصة بعيالك بشكل مرتب.</p></details>
       <details class="reveal"><summary>وين تروح بياناتي؟</summary><p>ما عندنا سيرفر. التطبيق يتواصل مع منصة مدرستي فقط، وبياناتك تبقى في جوالك. التفاصيل في <a href="privacy.html" style="color:var(--green2);font-weight:700">سياسة الخصوصية</a>.</p></details>
       <details class="reveal"><summary>أقدر أجربه قبل ما أسجل؟</summary><p>إيه، فيه زر «شوف مثال» يوريك شكل التطبيق ببيانات تجريبية.</p></details>
-      <details class="reveal"><summary>متوفر للأندرويد؟</summary><p>حالياً للآيفون في السعودية، ونسخة الأندرويد جاية قريب.</p></details>
+      <details class="reveal" id="android"><summary>كيف أثبّته على الأندرويد؟</summary><p>1) اضغط «حمّل للأندرويد» ونزّل الملف.<br>2) افتح الملف من التنبيهات أو من «التنزيلات».<br>3) إذا طلب الجوال السماح بالتثبيت من هذا المصدر، فعّله وارجع اضغط «تثبيت».<br>تجربة مجانية 24 ساعة، وبعدها تقدر تفعّل التطبيق بكود من المطوّر: راسلنا على <a href="mailto:support@abnaei.com" style="color:var(--green2);font-weight:700">support@abnaei.com</a>. ونسخة Google Play جاية قريب.</p></details>
     </div>
   </div>
 </section>
 
 <div class="wrap">
-  <div class="cta reveal">
+  <div class="cta reveal" id="download">
     <h2>جرّبه الحين <span class="gold-text">وارتاح</span></h2>
     <p class="sub">كل عيالك في شاشة وحدة</p>
-    <a class="btn gold" href="https://apps.apple.com/sa/app/id6844526636">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>
-      حمّله من App Store
-    </a>
+    <div class="btns" style="justify-content:center;opacity:1;animation:none">
+      <a class="btn gold" href="https://apps.apple.com/sa/app/id6844526636"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>App Store</a>
+      <a class="btn glass" href="https://github.com/hmsmm2030/abnaei-site/releases/latest/download/abnaei.apk" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16V11a7 7 0 0 1 14 0v5"/><path d="M5 16h14v2a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z"/><path d="M8 5 6.5 2.5M16 5l1.5-2.5"/><path d="M9.5 9.5h.01M14.5 9.5h.01"/></svg>أندرويد (APK)</a>
+    </div>
   </div>
 </div>
 
@@ -315,6 +315,8 @@ footer .links a:hover{color:var(--gold)}
   }), { threshold: .15 });
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
+  const openHash = () => { const d = document.getElementById(location.hash.slice(1)); if (d && d.tagName === 'DETAILS') { d.open = true; d.classList.add('in'); } };
+  addEventListener('hashchange', openHash); openHash();
   const phone = document.getElementById('phone'), stage = phone.parentElement;
   if (!reduce && matchMedia('(pointer:fine)').matches) {
     stage.addEventListener('mousemove', e => {
