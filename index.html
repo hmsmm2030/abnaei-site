@@ -132,7 +132,7 @@ h2{font-weight:800;font-size:clamp(32px,4vw,48px);text-align:center;line-height:
 .step span{color:rgba(255,255,255,.65);font-size:17px}
 
 /* STATS */
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:70px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:70px}
 .stat{text-align:center;padding:28px;border-radius:24px;background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px var(--line)}
 .stat strong{display:block;font-size:52px;font-weight:800;line-height:1.1}
 .stat small{color:rgba(255,255,255,.6);font-size:16px}
@@ -253,6 +253,7 @@ footer .links a:hover{color:var(--gold)}
       <div class="step reveal"><div class="n">3</div><b>كل عيالك قدامك</b><span>واجبات واختبارات ورسائل بشاشة وحدة</span></div>
     </div>
     <div class="stats">
+      <div class="stat reveal"><strong class="gold-text" id="dl" data-count="0">0</strong><small>ولي أمر حمّلوا التطبيق</small></div>
       <div class="stat reveal"><strong class="gold-text" data-count="1">0</strong><small>تسجيل دخول لكل العيال</small></div>
       <div class="stat reveal"><strong class="gold-text" data-count="4">0</strong><small>أقسام مرتبة: واجبات، اختبارات، رسائل، تذكير</small></div>
       <div class="stat reveal"><strong class="gold-text" data-count="0" data-suffix=" سيرفر">0</strong><small>بياناتك تبقى في جوالك</small></div>
@@ -306,6 +307,16 @@ footer .links a:hover{color:var(--gold)}
     let t0; const step = t => { t0 ??= t; const p = Math.min((t - t0) / 1200, 1); el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))) + suf; if (p < 1) requestAnimationFrame(step); };
     requestAnimationFrame(step);
   };
+  // live download count: Android from the GitHub release, iPhone from stats.json
+  const dl = document.getElementById('dl');
+  Promise.all([
+    fetch('stats.json', { cache: 'no-store' }).then(r => r.json()).then(j => +j.ios || 0).catch(() => 0),
+    fetch('https://api.github.com/repos/hmsmm2030/abnaei-site/releases').then(r => r.json())
+      .then(rs => rs.reduce((n, r) => n + (r.assets || []).filter(a => a.name.endsWith('.apk')).reduce((m, a) => m + a.download_count, 0), 0)).catch(() => 0),
+  ]).then(([ios, apk]) => {
+    dl.dataset.count = ios + apk;
+    if (dl.closest('.reveal')?.classList.contains('in')) count(dl);
+  });
   const io = new IntersectionObserver(es => es.forEach(e => {
     if (!e.isIntersecting) return;
     const el = e.target, sibs = [...el.parentElement.children].filter(c => c.classList.contains('reveal'));
