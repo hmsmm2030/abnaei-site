@@ -40,6 +40,8 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke
 .btn.ghost{border:1.5px solid rgba(255,255,255,.35);color:#fff}
 .btn.dark{background:var(--ink);color:#fff}
 .hero small.note{display:block;margin-top:14px;opacity:.7;font-size:14px}
+.hero small.dl-warn{margin-top:6px}.hero small.dl-warn a{color:inherit;font-weight:800;text-decoration:underline}
+.faq details ol{margin:8px 0 0;padding-inline-start:22px;line-height:1.9}
 /* screen mock */
 .mock{background:#fff;color:var(--ink);border-radius:18px;box-shadow:0 30px 80px rgba(0,0,0,.35);overflow:hidden;transform:rotate(-1.5deg)}
 .mock .bar{display:flex;gap:6px;padding:10px 14px;background:#eef1ee}.mock .bar i{width:10px;height:10px;border-radius:50%;background:#cfd6d2}
@@ -127,6 +129,7 @@ footer a{color:var(--gold2)}
       <a class="btn ghost" href="../download/control-guide.pdf" target="_blank" rel="noopener"><svg class="i"><use href="#i-book"/></svg>دليل الاستخدام</a>
     </div>
     <small class="note">تجربة مجانية 14 يوم حتى 50 طالب · لويندوز 10 و 11</small>
+    <small class="note dl-warn"><svg class="i" style="width:16px;height:16px;vertical-align:-3px"><use href="#i-shield"/></svg> لو ظهر لك تنبيه من المتصفح أو ويندوز عند التنزيل، هذا طبيعي مع البرامج الجديدة · <a href="#safe">كيف أكمل التنزيل؟</a></small>
   </div>
   <div class="mock" aria-hidden="true">
     <div class="bar"><i></i><i></i><i></i></div>
@@ -205,6 +208,15 @@ footer a{color:var(--gold2)}
 <section id="faq" style="padding-top:0"><div class="wrap">
   <div class="h"><h2>أسئلة شائعة</h2></div>
   <div class="faq">
+    <details id="safe"><summary>ظهر لي تنبيه أن الملف "قد يكون خطيراً"، هل البرنامج آمن؟</summary>
+      <p>نعم. التنبيه يظهر مع أي برنامج جديد ما نزّله ناس كثير بعد، ولا يعني وجود فيروس. البرنامج يشتغل على جهاز المدرسة فقط، ولا يرسل بيانات الطلاب لأي مكان. ولو تبي تتأكد بنفسك، افحص الملف بمكافح الفيروسات قبل تشغيله.</p>
+      <p><b>في متصفح Chrome:</b></p>
+      <ol><li>اضغط على أيقونة التنزيلات أعلى المتصفح.</li><li>عند control.exe اضغط <b>"تنزيل ملف مريب"</b> (أو "الاحتفاظ").</li></ol>
+      <p><b>في متصفح Edge:</b></p>
+      <ol><li>مرّر الماوس على الملف في قائمة التنزيلات واضغط النقاط الثلاث.</li><li>اختر <b>"الاحتفاظ"</b>، ثم <b>"إظهار المزيد"</b> ← <b>"الاحتفاظ على أي حال"</b>.</li></ol>
+      <p><b>إذا ظهرت نافذة ويندوز الزرقاء "حمى Windows جهاز الكمبيوتر":</b></p>
+      <ol><li>اضغط <b>"مزيد من المعلومات"</b>.</li><li>اضغط <b>"تشغيل على أي حال"</b>.</li></ol>
+      <p>ولو احتجت مساعدة في التثبيت، راسلنا ونثبّته معك.</p></details>
     <details><summary>هل يحتاج إنترنت؟</summary><p>لا. البرنامج يشتغل على جهاز المدرسة، والأجهزة الثانية تفتحه من شبكة المدرسة. الإنترنت يُستخدم فقط للتنبيه بوجود تحديث.</p></details>
     <details><summary>وش يصير لبياناتي بعد التجربة؟</summary><p>تبقى كما هي. بعد التفعيل برمز الشراء تكمل بنفس الحساب والبيانات.</p></details>
     <details><summary>كم جهاز أقدر أستخدم؟</summary><p>يُثبّت على جهاز واحد (جهاز الكنترول)، وتفتحه من أي عدد من الأجهزة على نفس الشبكة عن طريق المتصفح.</p></details>
