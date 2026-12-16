@@ -334,7 +334,7 @@ footer .links a:hover{color:var(--gold)}
   // live download count: Android from the GitHub release, iPhone from stats.json
   const dl = document.getElementById('dl');
   Promise.all([
-    fetch('stats.json', { cache: 'no-store' }).then(r => r.json()).then(j => +j.ios || 0).catch(() => 0),
+    fetch('stats.json', { cache: 'no-store' }).then(r => r.json()).then(j => (+j.ios || 0) + (+j.apkBefore || 0)).catch(() => 0),
     fetch('https://api.github.com/repos/hmsmm2030/abnaei-site/releases').then(r => r.json())
       .then(rs => rs.reduce((n, r) => n + (r.assets || []).filter(a => a.name.endsWith('.apk')).reduce((m, a) => m + a.download_count, 0), 0)).catch(() => 0),
   ]).then(([ios, apk]) => {
